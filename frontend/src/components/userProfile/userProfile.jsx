@@ -28,7 +28,7 @@ export default function UserProfile() {
       setName(res.data.name || "");
       setEmail(res.data.email || "");
     } catch (err) {
-      console.error("Error fetching user:", err);
+      alert("in progress");
     }
   };
 
@@ -39,7 +39,7 @@ export default function UserProfile() {
       const res = await api.get(`/posts/${user._id}`); 
       setPosts(res.data.posts || []);
     } catch (err) {
-      console.error("Error fetching posts:", err);
+      alert("in progress");
       setError("Failed to load posts");
       setPosts([]);
     } finally {
@@ -76,7 +76,6 @@ export default function UserProfile() {
       setEditing(false);
       alert("Profile updated successfully!");
     } catch (err) {
-      console.error("Update error:", err);
       alert(err.response?.data?.message || "Failed to update profile");
     }
   };
