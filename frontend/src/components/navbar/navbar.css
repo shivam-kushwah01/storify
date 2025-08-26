@@ -1,0 +1,210 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 4rem;
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 1rem;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 0 2rem;
+  flex-wrap: wrap;
+}
+
+.innerDiv {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: nowrap;
+}
+
+.innerDiv button {
+  margin: 0.5rem 0;
+  cursor: pointer;
+}
+
+.logo {
+  width: 45px;
+  height: 45px;
+  background: url('storify.svg') no-repeat center center;
+  background-size: contain;
+  flex-shrink: 0;
+}
+
+.name h2 {
+  margin: 0 0 0 0;
+  font-weight: 500;
+  color: white;
+  user-select: none;
+  white-space: nowrap;
+}
+
+/* Search form */
+
+.search {
+  display: flex;
+  width: 30%;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 2rem;
+  padding: 0 0.5rem;
+  margin-left: 4rem;
+  box-sizing: border-box;
+  min-width: 150px;
+  height: 2.5rem;
+}
+
+.search i {
+  width: 10%;
+  font-size: 1.5rem;
+  color: black;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.search input {
+  width: 90%;
+  height: 100%;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1rem;
+  padding-left: 0.75rem;
+  background: transparent;
+  color: black;
+}
+
+.search input::placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+.search input:focus {
+  outline: none;
+}
+
+/* Buttons */
+
+.btn {
+  height: 2rem;
+  aspect-ratio: 2.5;
+  border-radius: 1rem;
+  border: none;
+  background: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.signup {
+  border: 1px solid white;
+  color: white;
+  margin-right: 0.5rem;
+}
+
+.login {
+  background-color: #16FF00;
+  border-radius: 0.5rem;
+}
+
+.logout {
+  background-color: red;
+  color: white;
+}
+/* Bottom navigation */
+
+.nav-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  font-size: 1rem;
+  padding: 0 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.nav-bottom a {
+  color: white;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.nav-bottom a:hover,
+.nav-bottom a:focus {
+  color: #16FF00;
+  outline: none;
+}
+
+/* Screen reader only */
+
+.sr-only {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  white-space: nowrap;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .nav {
+    justify-content: center;
+    height: auto;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .search {
+    width: 100%;
+    margin-left: 0;
+    max-width: 400px;
+  }
+
+  .innerDiv {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .nav-bottom {
+    gap: 1.5rem;
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem 1rem 0.5rem 1rem;
+  }
+
+  .innerDiv {
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .search {
+    max-width: 100%;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .nav-bottom {
+    font-size: 0.9rem;
+    gap: 1rem;
+    padding: 0 0.5rem 1rem 0.5rem;
+    flex-wrap: wrap;
+  }
+}
